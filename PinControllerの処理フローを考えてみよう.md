@@ -1,3 +1,4 @@
+```
 <?php
 
 namespace App\Http\Controllers\Api;
@@ -38,3 +39,4 @@ class PinController extends Controller
          // 友達になったら、友達になった人の情報をレスポンスする
     }
 }
+```
